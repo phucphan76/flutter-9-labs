@@ -1,0 +1,33 @@
+name: lab2_mi_card
+description: "Lab 2: MiCard - Digital business card Flutter application."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - images/
+  fonts:
+    - family: DisplayItalic
+      fonts:
+        - asset: fonts/DisplayItalic.ttf
+          style: italic
+          weight: 700
+    - family: SansApp
+      fonts:
+        - asset: fonts/SansRegular.ttf
+        - asset: fonts/SansBold.ttf
+          weight: 700

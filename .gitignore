@@ -1,0 +1,32 @@
+# Submission package for Google Drive (contains large MP4 videos and compiled reports)
+submission_drive/
+
+# Local secrets & API keys
+.env
+*.env
+!*.env.example
+lab9_clima/api_key.json
+lab9_clima/.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Flutter / Dart build artifacts
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/android/.gradle/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
